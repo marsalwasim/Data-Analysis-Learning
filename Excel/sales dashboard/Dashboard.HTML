@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive Sales Dashboard - Dark Theme</title>
+  <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      padding: 20px;
+      background: #1e1e2f;
+      color: #ffffff;
+    }
+    #upload-label {
+      padding: 15px;
+      border: 2px dashed #444;
+      border-radius: 12px;
+      text-align: center;
+      background: #2b2b3c;
+      cursor: pointer;
+      margin-bottom: 30px;
+      color: #ccc;
+      transition: background 0.3s;
+    }
+    #upload-label:hover {
+      background: #3a3a4f;
+    }
+    .chart {
+      margin-bottom: 50px;
+      background: #2a2a3d;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+    }
+  </style>
+</head>
+<body>
+  <h1 style="text-align:center; color:#fff">📊 Interactive Sales Dashboard (Dark Theme)</h1>
+  <label id="upload-label">
+    Upload JSON Sales File
+    <input type="file" id="file-input" accept=".json" hidden>
+  </label>
+
+  <div id="charts">
+    <div id="revenueOverTime" class="chart"></div>
+    <div id="profitByCategory" class="chart"></div>
+    <div id="revenueByRegion" class="chart"></div>
+    <div id="topSalesReps" class="chart"></div>
+    <div id="unitsSoldVsProfit" class="chart"></div>
+  </div>
+
+  <script>
+    document.getElementById('upload-label').onclick = () => document.getElementById('file-input').click();
+
+    document.getElementById('file-input').addEventListener('change', function (evt) {
+      const file = evt.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        const data = JSON.parse(e.target.result);
+        generateDashboard(data);
+      };
+      reader.readAsText(file);
+    });
+
+    function generateDashboard(data) {
+      data.forEach(row => row.Date = new Date(row.Date));
+
+      const groupBy = (arr, keyFn) => Object.values(arr.reduce((acc, row) => {
+        const key = keyFn(row);
+        acc[key] = acc[key] || [];
+        acc[key].push(row);
+        return acc;
+      }, {}));
+
+      const sumByKey = (rows, key) => rows.reduce((acc, row) => acc + row[key], 0);
+
+      const darkLayout = {
+        paper_bgcolor: '#2a2a3d',
+        plot_bgcolor: '#2a2a3d',
+        font: { color: '#fff' },
+      };
+
+      // 1. Revenue Over Time
+      const revenueByDate = groupBy(data, r => r.Date.toISOString().slice(0, 10)).map(group => ({
+        date: group[0].Date.toISOString().slice(0, 10),
+        revenue: sumByKey(group, 'Revenue')
+      })).sort((a, b) => new Date(a.date) - new Date(b.date));
+      Plotly.newPlot('revenueOverTime', [{
+        x: revenueByDate.map(d => d.date),
+        y: revenueByDate.map(d => d.revenue),
+        type: 'scatter',
+        mode: 'lines+markers',
+        name: 'Revenue',
+        line: { color: '#42f5b3' }
+      }], { title: '📈 Total Revenue Over Time', ...darkLayout });
+
+      // 2. Profit by Product Category
+      const categoryProfit = groupBy(data, r => r["Product Category"]).map(group => ({
+        category: group[0]["Product Category"],
+        profit: sumByKey(group, 'Profit')
+      }));
+      Plotly.newPlot('profitByCategory', [{
+        labels: categoryProfit.map(c => c.category),
+        values: categoryProfit.map(c => c.profit),
+        type: 'pie',
+        hole: 0.4
+      }], { title: '🧩 Profit by Product Category', ...darkLayout });
+
+      // 3. Revenue by Region
+      const regionRevenue = groupBy(data, r => r.Region).map(group => ({
+        region: group[0].Region,
+        revenue: sumByKey(group, 'Revenue')
+      }));
+      Plotly.newPlot('revenueByRegion', [{
+        x: regionRevenue.map(r => r.region),
+        y: regionRevenue.map(r => r.revenue),
+        type: 'bar',
+        marker: { color: '#8ecae6' }
+      }], { title: '🌍 Revenue by Region', ...darkLayout });
+
+      // 4. Top Sales Reps
+      const salesRepRevenue = groupBy(data, r => r["Sales Rep"]).map(group => ({
+        rep: group[0]["Sales Rep"],
+        revenue: sumByKey(group, 'Revenue')
+      })).sort((a, b) => b.revenue - a.revenue);
+      Plotly.newPlot('topSalesReps', [{
+        x: salesRepRevenue.map(r => r.rep),
+        y: salesRepRevenue.map(r => r.revenue),
+        type: 'bar',
+        marker: { color: '#f8961e' }
+      }], { title: '🏅 Top Sales Representatives', ...darkLayout });
+
+      // 5. Units Sold vs Profit
+      Plotly.newPlot('unitsSoldVsProfit', [{
+        x: data.map(d => d['Units Sold']),
+        y: data.map(d => d['Profit']),
+        text: data.map(d => d.Product),
+        mode: 'markers',
+        marker: {
+          size: data.map(d => d.Revenue / 100),
+          color: data.map(d => d['Unit Price']),
+          colorscale: 'Electric',
+          showscale: true
+        },
+        type: 'scatter'
+      }], {
+        title: '⚖️ Units Sold vs Profit (Bubble Size = Revenue)',
+        xaxis: { title: 'Units Sold' },
+        yaxis: { title: 'Profit' },
+        ...darkLayout
+      });
+    }
+  </script>
+</body>
+</html>

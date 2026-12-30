@@ -1,0 +1,9002 @@
+[
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 17,
+    "Unit Price": 925,
+    "Total Sale": 15725
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 6,
+    "Unit Price": 1223,
+    "Total Sale": 7338
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 16,
+    "Unit Price": 709,
+    "Total Sale": 11344
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 12,
+    "Unit Price": 1081,
+    "Total Sale": 12972
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 19,
+    "Unit Price": 1102,
+    "Total Sale": 20938
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 5,
+    "Unit Price": 345,
+    "Total Sale": 1725
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 17,
+    "Unit Price": 1035,
+    "Total Sale": 17595
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 1,
+    "Unit Price": 975,
+    "Total Sale": 975
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 10,
+    "Unit Price": 689,
+    "Total Sale": 6890
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 15,
+    "Unit Price": 389,
+    "Total Sale": 5835
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 11,
+    "Unit Price": 677,
+    "Total Sale": 7447
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 13,
+    "Unit Price": 488,
+    "Total Sale": 6344
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 5,
+    "Unit Price": 1217,
+    "Total Sale": 6085
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 1,
+    "Unit Price": 991,
+    "Total Sale": 991
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 12,
+    "Unit Price": 879,
+    "Total Sale": 10548
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 11,
+    "Unit Price": 568,
+    "Total Sale": 6248
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 17,
+    "Unit Price": 1025,
+    "Total Sale": 17425
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 4,
+    "Unit Price": 1118,
+    "Total Sale": 4472
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 15,
+    "Unit Price": 1004,
+    "Total Sale": 15060
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 9,
+    "Unit Price": 1312,
+    "Total Sale": 11808
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 19,
+    "Unit Price": 1001,
+    "Total Sale": 19019
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 19,
+    "Unit Price": 993,
+    "Total Sale": 18867
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 12,
+    "Unit Price": 204,
+    "Total Sale": 2448
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 5,
+    "Unit Price": 1254,
+    "Total Sale": 6270
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 10,
+    "Unit Price": 1288,
+    "Total Sale": 12880
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 17,
+    "Unit Price": 137,
+    "Total Sale": 2329
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 5,
+    "Unit Price": 1329,
+    "Total Sale": 6645
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 16,
+    "Unit Price": 1146,
+    "Total Sale": 18336
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 7,
+    "Unit Price": 980,
+    "Total Sale": 6860
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 9,
+    "Unit Price": 228,
+    "Total Sale": 2052
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 3,
+    "Unit Price": 261,
+    "Total Sale": 783
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 15,
+    "Unit Price": 1307,
+    "Total Sale": 19605
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 16,
+    "Unit Price": 514,
+    "Total Sale": 8224
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 18,
+    "Unit Price": 1296,
+    "Total Sale": 23328
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 14,
+    "Unit Price": 680,
+    "Total Sale": 9520
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 3,
+    "Unit Price": 874,
+    "Total Sale": 2622
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 12,
+    "Unit Price": 1337,
+    "Total Sale": 16044
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 9,
+    "Unit Price": 1280,
+    "Total Sale": 11520
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 7,
+    "Unit Price": 656,
+    "Total Sale": 4592
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 9,
+    "Unit Price": 934,
+    "Total Sale": 8406
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 13,
+    "Unit Price": 415,
+    "Total Sale": 5395
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 18,
+    "Unit Price": 325,
+    "Total Sale": 5850
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 5,
+    "Unit Price": 429,
+    "Total Sale": 2145
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 13,
+    "Unit Price": 1382,
+    "Total Sale": 17966
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 4,
+    "Unit Price": 1341,
+    "Total Sale": 5364
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 2,
+    "Unit Price": 994,
+    "Total Sale": 1988
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 16,
+    "Unit Price": 1137,
+    "Total Sale": 18192
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 9,
+    "Unit Price": 859,
+    "Total Sale": 7731
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 9,
+    "Unit Price": 1423,
+    "Total Sale": 12807
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 6,
+    "Unit Price": 974,
+    "Total Sale": 5844
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 11,
+    "Unit Price": 543,
+    "Total Sale": 5973
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 1,
+    "Unit Price": 1171,
+    "Total Sale": 1171
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 4,
+    "Unit Price": 1144,
+    "Total Sale": 4576
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 13,
+    "Unit Price": 413,
+    "Total Sale": 5369
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 13,
+    "Unit Price": 619,
+    "Total Sale": 8047
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 13,
+    "Unit Price": 812,
+    "Total Sale": 10556
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 2,
+    "Unit Price": 325,
+    "Total Sale": 650
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 9,
+    "Unit Price": 99,
+    "Total Sale": 891
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 8,
+    "Unit Price": 1431,
+    "Total Sale": 11448
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 7,
+    "Unit Price": 777,
+    "Total Sale": 5439
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 4,
+    "Unit Price": 955,
+    "Total Sale": 3820
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 18,
+    "Unit Price": 977,
+    "Total Sale": 17586
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 3,
+    "Unit Price": 613,
+    "Total Sale": 1839
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 6,
+    "Unit Price": 832,
+    "Total Sale": 4992
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 12,
+    "Unit Price": 534,
+    "Total Sale": 6408
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 12,
+    "Unit Price": 1157,
+    "Total Sale": 13884
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 8,
+    "Unit Price": 633,
+    "Total Sale": 5064
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 1,
+    "Unit Price": 1369,
+    "Total Sale": 1369
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 4,
+    "Unit Price": 285,
+    "Total Sale": 1140
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 11,
+    "Unit Price": 105,
+    "Total Sale": 1155
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 3,
+    "Unit Price": 409,
+    "Total Sale": 1227
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 13,
+    "Unit Price": 159,
+    "Total Sale": 2067
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 17,
+    "Unit Price": 241,
+    "Total Sale": 4097
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 10,
+    "Unit Price": 953,
+    "Total Sale": 9530
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 12,
+    "Unit Price": 1166,
+    "Total Sale": 13992
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 15,
+    "Unit Price": 911,
+    "Total Sale": 13665
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 10,
+    "Unit Price": 617,
+    "Total Sale": 6170
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 14,
+    "Unit Price": 1133,
+    "Total Sale": 15862
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 13,
+    "Unit Price": 699,
+    "Total Sale": 9087
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 5,
+    "Unit Price": 88,
+    "Total Sale": 440
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 6,
+    "Unit Price": 1122,
+    "Total Sale": 6732
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 2,
+    "Unit Price": 1493,
+    "Total Sale": 2986
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 17,
+    "Unit Price": 686,
+    "Total Sale": 11662
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 4,
+    "Unit Price": 1086,
+    "Total Sale": 4344
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 14,
+    "Unit Price": 85,
+    "Total Sale": 1190
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 10,
+    "Unit Price": 150,
+    "Total Sale": 1500
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 3,
+    "Unit Price": 1159,
+    "Total Sale": 3477
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 3,
+    "Unit Price": 1296,
+    "Total Sale": 3888
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 15,
+    "Unit Price": 1411,
+    "Total Sale": 21165
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 6,
+    "Unit Price": 215,
+    "Total Sale": 1290
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 17,
+    "Unit Price": 432,
+    "Total Sale": 7344
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 12,
+    "Unit Price": 1449,
+    "Total Sale": 17388
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 11,
+    "Unit Price": 839,
+    "Total Sale": 9229
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 4,
+    "Unit Price": 80,
+    "Total Sale": 320
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 6,
+    "Unit Price": 1448,
+    "Total Sale": 8688
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 1,
+    "Unit Price": 60,
+    "Total Sale": 60
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 16,
+    "Unit Price": 1375,
+    "Total Sale": 22000
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 15,
+    "Unit Price": 145,
+    "Total Sale": 2175
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 17,
+    "Unit Price": 1263,
+    "Total Sale": 21471
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 8,
+    "Unit Price": 502,
+    "Total Sale": 4016
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 12,
+    "Unit Price": 241,
+    "Total Sale": 2892
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 10,
+    "Unit Price": 535,
+    "Total Sale": 5350
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 15,
+    "Unit Price": 1339,
+    "Total Sale": 20085
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 9,
+    "Unit Price": 1497,
+    "Total Sale": 13473
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 2,
+    "Unit Price": 1201,
+    "Total Sale": 2402
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 5,
+    "Unit Price": 287,
+    "Total Sale": 1435
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 6,
+    "Unit Price": 1428,
+    "Total Sale": 8568
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 7,
+    "Unit Price": 1185,
+    "Total Sale": 8295
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 1,
+    "Unit Price": 1416,
+    "Total Sale": 1416
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 7,
+    "Unit Price": 1218,
+    "Total Sale": 8526
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 12,
+    "Unit Price": 1138,
+    "Total Sale": 13656
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 16,
+    "Unit Price": 1320,
+    "Total Sale": 21120
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 16,
+    "Unit Price": 784,
+    "Total Sale": 12544
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 11,
+    "Unit Price": 1040,
+    "Total Sale": 11440
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 4,
+    "Unit Price": 874,
+    "Total Sale": 3496
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 13,
+    "Unit Price": 155,
+    "Total Sale": 2015
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 7,
+    "Unit Price": 230,
+    "Total Sale": 1610
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 4,
+    "Unit Price": 233,
+    "Total Sale": 932
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 15,
+    "Unit Price": 275,
+    "Total Sale": 4125
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 19,
+    "Unit Price": 826,
+    "Total Sale": 15694
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 9,
+    "Unit Price": 839,
+    "Total Sale": 7551
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 11,
+    "Unit Price": 1162,
+    "Total Sale": 12782
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 8,
+    "Unit Price": 737,
+    "Total Sale": 5896
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 1,
+    "Unit Price": 579,
+    "Total Sale": 579
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 8,
+    "Unit Price": 1444,
+    "Total Sale": 11552
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 13,
+    "Unit Price": 1021,
+    "Total Sale": 13273
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 4,
+    "Unit Price": 985,
+    "Total Sale": 3940
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 8,
+    "Unit Price": 1472,
+    "Total Sale": 11776
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 3,
+    "Unit Price": 155,
+    "Total Sale": 465
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 9,
+    "Unit Price": 1344,
+    "Total Sale": 12096
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 2,
+    "Unit Price": 880,
+    "Total Sale": 1760
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 2,
+    "Unit Price": 728,
+    "Total Sale": 1456
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 13,
+    "Unit Price": 898,
+    "Total Sale": 11674
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 15,
+    "Unit Price": 1105,
+    "Total Sale": 16575
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 12,
+    "Unit Price": 442,
+    "Total Sale": 5304
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 4,
+    "Unit Price": 89,
+    "Total Sale": 356
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 8,
+    "Unit Price": 709,
+    "Total Sale": 5672
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 9,
+    "Unit Price": 1291,
+    "Total Sale": 11619
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 5,
+    "Unit Price": 1030,
+    "Total Sale": 5150
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 18,
+    "Unit Price": 1155,
+    "Total Sale": 20790
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 11,
+    "Unit Price": 894,
+    "Total Sale": 9834
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 15,
+    "Unit Price": 250,
+    "Total Sale": 3750
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 9,
+    "Unit Price": 496,
+    "Total Sale": 4464
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 17,
+    "Unit Price": 1111,
+    "Total Sale": 18887
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 12,
+    "Unit Price": 1284,
+    "Total Sale": 15408
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 7,
+    "Unit Price": 493,
+    "Total Sale": 3451
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 10,
+    "Unit Price": 1400,
+    "Total Sale": 14000
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 10,
+    "Unit Price": 810,
+    "Total Sale": 8100
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 13,
+    "Unit Price": 276,
+    "Total Sale": 3588
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 19,
+    "Unit Price": 97,
+    "Total Sale": 1843
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 11,
+    "Unit Price": 1091,
+    "Total Sale": 12001
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 13,
+    "Unit Price": 961,
+    "Total Sale": 12493
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 8,
+    "Unit Price": 236,
+    "Total Sale": 1888
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 8,
+    "Unit Price": 394,
+    "Total Sale": 3152
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 4,
+    "Unit Price": 273,
+    "Total Sale": 1092
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 15,
+    "Unit Price": 879,
+    "Total Sale": 13185
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 11,
+    "Unit Price": 537,
+    "Total Sale": 5907
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 11,
+    "Unit Price": 926,
+    "Total Sale": 10186
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 1,
+    "Unit Price": 898,
+    "Total Sale": 898
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 17,
+    "Unit Price": 1302,
+    "Total Sale": 22134
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 15,
+    "Unit Price": 1463,
+    "Total Sale": 21945
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 6,
+    "Unit Price": 1028,
+    "Total Sale": 6168
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 15,
+    "Unit Price": 1066,
+    "Total Sale": 15990
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 9,
+    "Unit Price": 237,
+    "Total Sale": 2133
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 14,
+    "Unit Price": 319,
+    "Total Sale": 4466
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 18,
+    "Unit Price": 359,
+    "Total Sale": 6462
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 17,
+    "Unit Price": 1205,
+    "Total Sale": 20485
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 18,
+    "Unit Price": 1145,
+    "Total Sale": 20610
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 5,
+    "Unit Price": 894,
+    "Total Sale": 4470
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 9,
+    "Unit Price": 1260,
+    "Total Sale": 11340
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 11,
+    "Unit Price": 535,
+    "Total Sale": 5885
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 1,
+    "Unit Price": 1264,
+    "Total Sale": 1264
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 18,
+    "Unit Price": 1495,
+    "Total Sale": 26910
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 6,
+    "Unit Price": 169,
+    "Total Sale": 1014
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 2,
+    "Unit Price": 269,
+    "Total Sale": 538
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 15,
+    "Unit Price": 102,
+    "Total Sale": 1530
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 14,
+    "Unit Price": 1485,
+    "Total Sale": 20790
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 5,
+    "Unit Price": 1310,
+    "Total Sale": 6550
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 6,
+    "Unit Price": 807,
+    "Total Sale": 4842
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 6,
+    "Unit Price": 787,
+    "Total Sale": 4722
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 18,
+    "Unit Price": 769,
+    "Total Sale": 13842
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 14,
+    "Unit Price": 455,
+    "Total Sale": 6370
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 10,
+    "Unit Price": 657,
+    "Total Sale": 6570
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 14,
+    "Unit Price": 1070,
+    "Total Sale": 14980
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 13,
+    "Unit Price": 471,
+    "Total Sale": 6123
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 3,
+    "Unit Price": 761,
+    "Total Sale": 2283
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 6,
+    "Unit Price": 296,
+    "Total Sale": 1776
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 8,
+    "Unit Price": 121,
+    "Total Sale": 968
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 12,
+    "Unit Price": 234,
+    "Total Sale": 2808
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 13,
+    "Unit Price": 55,
+    "Total Sale": 715
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 11,
+    "Unit Price": 1279,
+    "Total Sale": 14069
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 12,
+    "Unit Price": 955,
+    "Total Sale": 11460
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 1,
+    "Unit Price": 436,
+    "Total Sale": 436
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 17,
+    "Unit Price": 748,
+    "Total Sale": 12716
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 16,
+    "Unit Price": 1149,
+    "Total Sale": 18384
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 11,
+    "Unit Price": 1250,
+    "Total Sale": 13750
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 13,
+    "Unit Price": 876,
+    "Total Sale": 11388
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 18,
+    "Unit Price": 398,
+    "Total Sale": 7164
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 11,
+    "Unit Price": 1328,
+    "Total Sale": 14608
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 12,
+    "Unit Price": 357,
+    "Total Sale": 4284
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 6,
+    "Unit Price": 1418,
+    "Total Sale": 8508
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 9,
+    "Unit Price": 1200,
+    "Total Sale": 10800
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 16,
+    "Unit Price": 336,
+    "Total Sale": 5376
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 4,
+    "Unit Price": 815,
+    "Total Sale": 3260
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 3,
+    "Unit Price": 774,
+    "Total Sale": 2322
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 16,
+    "Unit Price": 811,
+    "Total Sale": 12976
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 12,
+    "Unit Price": 432,
+    "Total Sale": 5184
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 11,
+    "Unit Price": 1479,
+    "Total Sale": 16269
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 5,
+    "Unit Price": 437,
+    "Total Sale": 2185
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 18,
+    "Unit Price": 574,
+    "Total Sale": 10332
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 19,
+    "Unit Price": 688,
+    "Total Sale": 13072
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 6,
+    "Unit Price": 987,
+    "Total Sale": 5922
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 18,
+    "Unit Price": 325,
+    "Total Sale": 5850
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 6,
+    "Unit Price": 549,
+    "Total Sale": 3294
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 4,
+    "Unit Price": 766,
+    "Total Sale": 3064
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 12,
+    "Unit Price": 386,
+    "Total Sale": 4632
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 19,
+    "Unit Price": 981,
+    "Total Sale": 18639
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 2,
+    "Unit Price": 530,
+    "Total Sale": 1060
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 17,
+    "Unit Price": 960,
+    "Total Sale": 16320
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 11,
+    "Unit Price": 1346,
+    "Total Sale": 14806
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 11,
+    "Unit Price": 1131,
+    "Total Sale": 12441
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 16,
+    "Unit Price": 1401,
+    "Total Sale": 22416
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 2,
+    "Unit Price": 158,
+    "Total Sale": 316
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 2,
+    "Unit Price": 1352,
+    "Total Sale": 2704
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 8,
+    "Unit Price": 377,
+    "Total Sale": 3016
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 13,
+    "Unit Price": 364,
+    "Total Sale": 4732
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 10,
+    "Unit Price": 1184,
+    "Total Sale": 11840
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 8,
+    "Unit Price": 748,
+    "Total Sale": 5984
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 4,
+    "Unit Price": 830,
+    "Total Sale": 3320
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 15,
+    "Unit Price": 1302,
+    "Total Sale": 19530
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 1,
+    "Unit Price": 205,
+    "Total Sale": 205
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 11,
+    "Unit Price": 1345,
+    "Total Sale": 14795
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 7,
+    "Unit Price": 936,
+    "Total Sale": 6552
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 17,
+    "Unit Price": 1075,
+    "Total Sale": 18275
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 18,
+    "Unit Price": 807,
+    "Total Sale": 14526
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 12,
+    "Unit Price": 771,
+    "Total Sale": 9252
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 9,
+    "Unit Price": 962,
+    "Total Sale": 8658
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 5,
+    "Unit Price": 1359,
+    "Total Sale": 6795
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 10,
+    "Unit Price": 920,
+    "Total Sale": 9200
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 4,
+    "Unit Price": 62,
+    "Total Sale": 248
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 5,
+    "Unit Price": 657,
+    "Total Sale": 3285
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 10,
+    "Unit Price": 547,
+    "Total Sale": 5470
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 11,
+    "Unit Price": 287,
+    "Total Sale": 3157
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 10,
+    "Unit Price": 1167,
+    "Total Sale": 11670
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 8,
+    "Unit Price": 1411,
+    "Total Sale": 11288
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 2,
+    "Unit Price": 830,
+    "Total Sale": 1660
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 8,
+    "Unit Price": 1244,
+    "Total Sale": 9952
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 16,
+    "Unit Price": 655,
+    "Total Sale": 10480
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 5,
+    "Unit Price": 710,
+    "Total Sale": 3550
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 3,
+    "Unit Price": 898,
+    "Total Sale": 2694
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 12,
+    "Unit Price": 985,
+    "Total Sale": 11820
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 13,
+    "Unit Price": 677,
+    "Total Sale": 8801
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 13,
+    "Unit Price": 192,
+    "Total Sale": 2496
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 10,
+    "Unit Price": 1274,
+    "Total Sale": 12740
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 4,
+    "Unit Price": 1253,
+    "Total Sale": 5012
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 9,
+    "Unit Price": 763,
+    "Total Sale": 6867
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 2,
+    "Unit Price": 1437,
+    "Total Sale": 2874
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 19,
+    "Unit Price": 528,
+    "Total Sale": 10032
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 1,
+    "Unit Price": 614,
+    "Total Sale": 614
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 7,
+    "Unit Price": 520,
+    "Total Sale": 3640
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 17,
+    "Unit Price": 433,
+    "Total Sale": 7361
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 3,
+    "Unit Price": 975,
+    "Total Sale": 2925
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 3,
+    "Unit Price": 466,
+    "Total Sale": 1398
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 3,
+    "Unit Price": 357,
+    "Total Sale": 1071
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 17,
+    "Unit Price": 698,
+    "Total Sale": 11866
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 7,
+    "Unit Price": 1440,
+    "Total Sale": 10080
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 14,
+    "Unit Price": 1074,
+    "Total Sale": 15036
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 17,
+    "Unit Price": 1117,
+    "Total Sale": 18989
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 18,
+    "Unit Price": 788,
+    "Total Sale": 14184
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 13,
+    "Unit Price": 1171,
+    "Total Sale": 15223
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 18,
+    "Unit Price": 1338,
+    "Total Sale": 24084
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 4,
+    "Unit Price": 189,
+    "Total Sale": 756
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 1,
+    "Unit Price": 1310,
+    "Total Sale": 1310
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 18,
+    "Unit Price": 1023,
+    "Total Sale": 18414
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 1,
+    "Unit Price": 1066,
+    "Total Sale": 1066
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 13,
+    "Unit Price": 1002,
+    "Total Sale": 13026
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 10,
+    "Unit Price": 953,
+    "Total Sale": 9530
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 11,
+    "Unit Price": 121,
+    "Total Sale": 1331
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 9,
+    "Unit Price": 1263,
+    "Total Sale": 11367
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 9,
+    "Unit Price": 1341,
+    "Total Sale": 12069
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 5,
+    "Unit Price": 1394,
+    "Total Sale": 6970
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 1,
+    "Unit Price": 156,
+    "Total Sale": 156
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 17,
+    "Unit Price": 1305,
+    "Total Sale": 22185
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 2,
+    "Unit Price": 1115,
+    "Total Sale": 2230
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 13,
+    "Unit Price": 932,
+    "Total Sale": 12116
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 9,
+    "Unit Price": 188,
+    "Total Sale": 1692
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 4,
+    "Unit Price": 664,
+    "Total Sale": 2656
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 5,
+    "Unit Price": 912,
+    "Total Sale": 4560
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 11,
+    "Unit Price": 322,
+    "Total Sale": 3542
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 19,
+    "Unit Price": 465,
+    "Total Sale": 8835
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 3,
+    "Unit Price": 555,
+    "Total Sale": 1665
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 12,
+    "Unit Price": 782,
+    "Total Sale": 9384
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 19,
+    "Unit Price": 473,
+    "Total Sale": 8987
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 19,
+    "Unit Price": 1480,
+    "Total Sale": 28120
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 13,
+    "Unit Price": 439,
+    "Total Sale": 5707
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 7,
+    "Unit Price": 391,
+    "Total Sale": 2737
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 15,
+    "Unit Price": 995,
+    "Total Sale": 14925
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 7,
+    "Unit Price": 663,
+    "Total Sale": 4641
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 8,
+    "Unit Price": 542,
+    "Total Sale": 4336
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 5,
+    "Unit Price": 241,
+    "Total Sale": 1205
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 14,
+    "Unit Price": 548,
+    "Total Sale": 7672
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 4,
+    "Unit Price": 871,
+    "Total Sale": 3484
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 10,
+    "Unit Price": 1306,
+    "Total Sale": 13060
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 15,
+    "Unit Price": 276,
+    "Total Sale": 4140
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 18,
+    "Unit Price": 1444,
+    "Total Sale": 25992
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 13,
+    "Unit Price": 188,
+    "Total Sale": 2444
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 8,
+    "Unit Price": 905,
+    "Total Sale": 7240
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 9,
+    "Unit Price": 866,
+    "Total Sale": 7794
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 16,
+    "Unit Price": 1222,
+    "Total Sale": 19552
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 19,
+    "Unit Price": 1188,
+    "Total Sale": 22572
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 16,
+    "Unit Price": 1136,
+    "Total Sale": 18176
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 7,
+    "Unit Price": 153,
+    "Total Sale": 1071
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 14,
+    "Unit Price": 920,
+    "Total Sale": 12880
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 14,
+    "Unit Price": 717,
+    "Total Sale": 10038
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 4,
+    "Unit Price": 322,
+    "Total Sale": 1288
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 15,
+    "Unit Price": 1079,
+    "Total Sale": 16185
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 3,
+    "Unit Price": 1220,
+    "Total Sale": 3660
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 5,
+    "Unit Price": 233,
+    "Total Sale": 1165
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 1,
+    "Unit Price": 1101,
+    "Total Sale": 1101
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 3,
+    "Unit Price": 1192,
+    "Total Sale": 3576
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 15,
+    "Unit Price": 342,
+    "Total Sale": 5130
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 8,
+    "Unit Price": 1444,
+    "Total Sale": 11552
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 4,
+    "Unit Price": 1317,
+    "Total Sale": 5268
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 2,
+    "Unit Price": 1291,
+    "Total Sale": 2582
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 10,
+    "Unit Price": 226,
+    "Total Sale": 2260
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 4,
+    "Unit Price": 1372,
+    "Total Sale": 5488
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 3,
+    "Unit Price": 107,
+    "Total Sale": 321
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 2,
+    "Unit Price": 1342,
+    "Total Sale": 2684
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 17,
+    "Unit Price": 357,
+    "Total Sale": 6069
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 13,
+    "Unit Price": 1361,
+    "Total Sale": 17693
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 5,
+    "Unit Price": 1026,
+    "Total Sale": 5130
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 9,
+    "Unit Price": 1178,
+    "Total Sale": 10602
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 6,
+    "Unit Price": 1301,
+    "Total Sale": 7806
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 5,
+    "Unit Price": 1320,
+    "Total Sale": 6600
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 10,
+    "Unit Price": 749,
+    "Total Sale": 7490
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 8,
+    "Unit Price": 132,
+    "Total Sale": 1056
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 7,
+    "Unit Price": 1259,
+    "Total Sale": 8813
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 7,
+    "Unit Price": 301,
+    "Total Sale": 2107
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 6,
+    "Unit Price": 1428,
+    "Total Sale": 8568
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 3,
+    "Unit Price": 845,
+    "Total Sale": 2535
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 19,
+    "Unit Price": 946,
+    "Total Sale": 17974
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 15,
+    "Unit Price": 259,
+    "Total Sale": 3885
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 4,
+    "Unit Price": 865,
+    "Total Sale": 3460
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 12,
+    "Unit Price": 658,
+    "Total Sale": 7896
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 6,
+    "Unit Price": 496,
+    "Total Sale": 2976
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 19,
+    "Unit Price": 509,
+    "Total Sale": 9671
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 4,
+    "Unit Price": 1017,
+    "Total Sale": 4068
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 15,
+    "Unit Price": 521,
+    "Total Sale": 7815
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 9,
+    "Unit Price": 419,
+    "Total Sale": 3771
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 5,
+    "Unit Price": 949,
+    "Total Sale": 4745
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 13,
+    "Unit Price": 972,
+    "Total Sale": 12636
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 18,
+    "Unit Price": 186,
+    "Total Sale": 3348
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 5,
+    "Unit Price": 416,
+    "Total Sale": 2080
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 16,
+    "Unit Price": 961,
+    "Total Sale": 15376
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 19,
+    "Unit Price": 233,
+    "Total Sale": 4427
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 14,
+    "Unit Price": 1360,
+    "Total Sale": 19040
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 16,
+    "Unit Price": 521,
+    "Total Sale": 8336
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 15,
+    "Unit Price": 1448,
+    "Total Sale": 21720
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 4,
+    "Unit Price": 703,
+    "Total Sale": 2812
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 7,
+    "Unit Price": 798,
+    "Total Sale": 5586
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 16,
+    "Unit Price": 586,
+    "Total Sale": 9376
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 8,
+    "Unit Price": 851,
+    "Total Sale": 6808
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 17,
+    "Unit Price": 1323,
+    "Total Sale": 22491
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 16,
+    "Unit Price": 969,
+    "Total Sale": 15504
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 10,
+    "Unit Price": 559,
+    "Total Sale": 5590
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 10,
+    "Unit Price": 679,
+    "Total Sale": 6790
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 2,
+    "Unit Price": 1051,
+    "Total Sale": 2102
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 9,
+    "Unit Price": 1146,
+    "Total Sale": 10314
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 17,
+    "Unit Price": 1355,
+    "Total Sale": 23035
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 11,
+    "Unit Price": 965,
+    "Total Sale": 10615
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 10,
+    "Unit Price": 1433,
+    "Total Sale": 14330
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 17,
+    "Unit Price": 1083,
+    "Total Sale": 18411
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 4,
+    "Unit Price": 1284,
+    "Total Sale": 5136
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 16,
+    "Unit Price": 201,
+    "Total Sale": 3216
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 15,
+    "Unit Price": 1078,
+    "Total Sale": 16170
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 5,
+    "Unit Price": 1268,
+    "Total Sale": 6340
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 6,
+    "Unit Price": 1356,
+    "Total Sale": 8136
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 17,
+    "Unit Price": 513,
+    "Total Sale": 8721
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 1,
+    "Unit Price": 1186,
+    "Total Sale": 1186
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 19,
+    "Unit Price": 320,
+    "Total Sale": 6080
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 4,
+    "Unit Price": 1236,
+    "Total Sale": 4944
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 17,
+    "Unit Price": 509,
+    "Total Sale": 8653
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 9,
+    "Unit Price": 154,
+    "Total Sale": 1386
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 2,
+    "Unit Price": 1355,
+    "Total Sale": 2710
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 8,
+    "Unit Price": 211,
+    "Total Sale": 1688
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 15,
+    "Unit Price": 400,
+    "Total Sale": 6000
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 7,
+    "Unit Price": 483,
+    "Total Sale": 3381
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 6,
+    "Unit Price": 901,
+    "Total Sale": 5406
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 1,
+    "Unit Price": 189,
+    "Total Sale": 189
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 15,
+    "Unit Price": 1205,
+    "Total Sale": 18075
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 7,
+    "Unit Price": 136,
+    "Total Sale": 952
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 17,
+    "Unit Price": 232,
+    "Total Sale": 3944
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 2,
+    "Unit Price": 417,
+    "Total Sale": 834
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 9,
+    "Unit Price": 178,
+    "Total Sale": 1602
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 9,
+    "Unit Price": 1319,
+    "Total Sale": 11871
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 13,
+    "Unit Price": 719,
+    "Total Sale": 9347
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 6,
+    "Unit Price": 1451,
+    "Total Sale": 8706
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 6,
+    "Unit Price": 198,
+    "Total Sale": 1188
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 3,
+    "Unit Price": 1034,
+    "Total Sale": 3102
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 17,
+    "Unit Price": 901,
+    "Total Sale": 15317
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 17,
+    "Unit Price": 677,
+    "Total Sale": 11509
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 12,
+    "Unit Price": 495,
+    "Total Sale": 5940
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 16,
+    "Unit Price": 933,
+    "Total Sale": 14928
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 15,
+    "Unit Price": 343,
+    "Total Sale": 5145
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 13,
+    "Unit Price": 1216,
+    "Total Sale": 15808
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 1,
+    "Unit Price": 299,
+    "Total Sale": 299
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 17,
+    "Unit Price": 927,
+    "Total Sale": 15759
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 3,
+    "Unit Price": 997,
+    "Total Sale": 2991
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 15,
+    "Unit Price": 1024,
+    "Total Sale": 15360
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 4,
+    "Unit Price": 1375,
+    "Total Sale": 5500
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 4,
+    "Unit Price": 1098,
+    "Total Sale": 4392
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 18,
+    "Unit Price": 838,
+    "Total Sale": 15084
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 17,
+    "Unit Price": 1033,
+    "Total Sale": 17561
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 19,
+    "Unit Price": 938,
+    "Total Sale": 17822
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 11,
+    "Unit Price": 939,
+    "Total Sale": 10329
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 3,
+    "Unit Price": 119,
+    "Total Sale": 357
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 8,
+    "Unit Price": 674,
+    "Total Sale": 5392
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 14,
+    "Unit Price": 924,
+    "Total Sale": 12936
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 1,
+    "Unit Price": 1185,
+    "Total Sale": 1185
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 14,
+    "Unit Price": 1437,
+    "Total Sale": 20118
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 2,
+    "Unit Price": 1376,
+    "Total Sale": 2752
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 4,
+    "Unit Price": 520,
+    "Total Sale": 2080
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 19,
+    "Unit Price": 140,
+    "Total Sale": 2660
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 6,
+    "Unit Price": 579,
+    "Total Sale": 3474
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 1,
+    "Unit Price": 710,
+    "Total Sale": 710
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 17,
+    "Unit Price": 788,
+    "Total Sale": 13396
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 8,
+    "Unit Price": 775,
+    "Total Sale": 6200
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 19,
+    "Unit Price": 921,
+    "Total Sale": 17499
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 1,
+    "Unit Price": 241,
+    "Total Sale": 241
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 5,
+    "Unit Price": 1315,
+    "Total Sale": 6575
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 16,
+    "Unit Price": 187,
+    "Total Sale": 2992
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 6,
+    "Unit Price": 394,
+    "Total Sale": 2364
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 8,
+    "Unit Price": 1253,
+    "Total Sale": 10024
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 13,
+    "Unit Price": 1058,
+    "Total Sale": 13754
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 16,
+    "Unit Price": 552,
+    "Total Sale": 8832
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 3,
+    "Unit Price": 252,
+    "Total Sale": 756
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 19,
+    "Unit Price": 622,
+    "Total Sale": 11818
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 12,
+    "Unit Price": 241,
+    "Total Sale": 2892
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 16,
+    "Unit Price": 54,
+    "Total Sale": 864
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 11,
+    "Unit Price": 1310,
+    "Total Sale": 14410
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 10,
+    "Unit Price": 360,
+    "Total Sale": 3600
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 4,
+    "Unit Price": 598,
+    "Total Sale": 2392
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 12,
+    "Unit Price": 105,
+    "Total Sale": 1260
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 2,
+    "Unit Price": 492,
+    "Total Sale": 984
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 19,
+    "Unit Price": 1310,
+    "Total Sale": 24890
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 5,
+    "Unit Price": 919,
+    "Total Sale": 4595
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 8,
+    "Unit Price": 1270,
+    "Total Sale": 10160
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 7,
+    "Unit Price": 634,
+    "Total Sale": 4438
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 14,
+    "Unit Price": 801,
+    "Total Sale": 11214
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 3,
+    "Unit Price": 409,
+    "Total Sale": 1227
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 18,
+    "Unit Price": 868,
+    "Total Sale": 15624
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 16,
+    "Unit Price": 79,
+    "Total Sale": 1264
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 19,
+    "Unit Price": 157,
+    "Total Sale": 2983
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 19,
+    "Unit Price": 893,
+    "Total Sale": 16967
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 18,
+    "Unit Price": 766,
+    "Total Sale": 13788
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 16,
+    "Unit Price": 940,
+    "Total Sale": 15040
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 8,
+    "Unit Price": 1009,
+    "Total Sale": 8072
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 1,
+    "Unit Price": 942,
+    "Total Sale": 942
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 17,
+    "Unit Price": 781,
+    "Total Sale": 13277
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 12,
+    "Unit Price": 655,
+    "Total Sale": 7860
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 11,
+    "Unit Price": 506,
+    "Total Sale": 5566
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 5,
+    "Unit Price": 664,
+    "Total Sale": 3320
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 12,
+    "Unit Price": 747,
+    "Total Sale": 8964
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 17,
+    "Unit Price": 723,
+    "Total Sale": 12291
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 6,
+    "Unit Price": 1320,
+    "Total Sale": 7920
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 1,
+    "Unit Price": 592,
+    "Total Sale": 592
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 5,
+    "Unit Price": 906,
+    "Total Sale": 4530
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 14,
+    "Unit Price": 946,
+    "Total Sale": 13244
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 5,
+    "Unit Price": 327,
+    "Total Sale": 1635
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 1,
+    "Unit Price": 601,
+    "Total Sale": 601
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 18,
+    "Unit Price": 160,
+    "Total Sale": 2880
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 16,
+    "Unit Price": 434,
+    "Total Sale": 6944
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 9,
+    "Unit Price": 810,
+    "Total Sale": 7290
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 19,
+    "Unit Price": 1264,
+    "Total Sale": 24016
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 5,
+    "Unit Price": 743,
+    "Total Sale": 3715
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 2,
+    "Unit Price": 1499,
+    "Total Sale": 2998
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 15,
+    "Unit Price": 454,
+    "Total Sale": 6810
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 7,
+    "Unit Price": 1408,
+    "Total Sale": 9856
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 4,
+    "Unit Price": 1282,
+    "Total Sale": 5128
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 1,
+    "Unit Price": 71,
+    "Total Sale": 71
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 13,
+    "Unit Price": 727,
+    "Total Sale": 9451
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 7,
+    "Unit Price": 660,
+    "Total Sale": 4620
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 15,
+    "Unit Price": 1281,
+    "Total Sale": 19215
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 14,
+    "Unit Price": 57,
+    "Total Sale": 798
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 19,
+    "Unit Price": 751,
+    "Total Sale": 14269
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 18,
+    "Unit Price": 578,
+    "Total Sale": 10404
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 10,
+    "Unit Price": 651,
+    "Total Sale": 6510
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 9,
+    "Unit Price": 706,
+    "Total Sale": 6354
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 8,
+    "Unit Price": 215,
+    "Total Sale": 1720
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 10,
+    "Unit Price": 898,
+    "Total Sale": 8980
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 17,
+    "Unit Price": 545,
+    "Total Sale": 9265
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 2,
+    "Unit Price": 639,
+    "Total Sale": 1278
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 6,
+    "Unit Price": 478,
+    "Total Sale": 2868
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 5,
+    "Unit Price": 823,
+    "Total Sale": 4115
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 9,
+    "Unit Price": 212,
+    "Total Sale": 1908
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 5,
+    "Unit Price": 415,
+    "Total Sale": 2075
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 18,
+    "Unit Price": 1312,
+    "Total Sale": 23616
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 9,
+    "Unit Price": 121,
+    "Total Sale": 1089
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 17,
+    "Unit Price": 704,
+    "Total Sale": 11968
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 17,
+    "Unit Price": 318,
+    "Total Sale": 5406
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 12,
+    "Unit Price": 464,
+    "Total Sale": 5568
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 7,
+    "Unit Price": 1318,
+    "Total Sale": 9226
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 3,
+    "Unit Price": 1065,
+    "Total Sale": 3195
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 10,
+    "Unit Price": 724,
+    "Total Sale": 7240
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 2,
+    "Unit Price": 1133,
+    "Total Sale": 2266
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 3,
+    "Unit Price": 55,
+    "Total Sale": 165
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 16,
+    "Unit Price": 1031,
+    "Total Sale": 16496
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 2,
+    "Unit Price": 619,
+    "Total Sale": 1238
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 10,
+    "Unit Price": 456,
+    "Total Sale": 4560
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 6,
+    "Unit Price": 1290,
+    "Total Sale": 7740
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 11,
+    "Unit Price": 75,
+    "Total Sale": 825
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 7,
+    "Unit Price": 1078,
+    "Total Sale": 7546
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 15,
+    "Unit Price": 1035,
+    "Total Sale": 15525
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 6,
+    "Unit Price": 439,
+    "Total Sale": 2634
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 9,
+    "Unit Price": 759,
+    "Total Sale": 6831
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 12,
+    "Unit Price": 620,
+    "Total Sale": 7440
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 19,
+    "Unit Price": 803,
+    "Total Sale": 15257
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 3,
+    "Unit Price": 195,
+    "Total Sale": 585
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 15,
+    "Unit Price": 1461,
+    "Total Sale": 21915
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 2,
+    "Unit Price": 834,
+    "Total Sale": 1668
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 2,
+    "Unit Price": 1322,
+    "Total Sale": 2644
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 3,
+    "Unit Price": 575,
+    "Total Sale": 1725
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 6,
+    "Unit Price": 62,
+    "Total Sale": 372
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 15,
+    "Unit Price": 952,
+    "Total Sale": 14280
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 10,
+    "Unit Price": 433,
+    "Total Sale": 4330
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 9,
+    "Unit Price": 605,
+    "Total Sale": 5445
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 1,
+    "Unit Price": 936,
+    "Total Sale": 936
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 16,
+    "Unit Price": 1472,
+    "Total Sale": 23552
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 6,
+    "Unit Price": 68,
+    "Total Sale": 408
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 9,
+    "Unit Price": 624,
+    "Total Sale": 5616
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 4,
+    "Unit Price": 800,
+    "Total Sale": 3200
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 2,
+    "Unit Price": 1053,
+    "Total Sale": 2106
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 4,
+    "Unit Price": 468,
+    "Total Sale": 1872
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 1,
+    "Unit Price": 1410,
+    "Total Sale": 1410
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 19,
+    "Unit Price": 468,
+    "Total Sale": 8892
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 10,
+    "Unit Price": 171,
+    "Total Sale": 1710
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 15,
+    "Unit Price": 481,
+    "Total Sale": 7215
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 19,
+    "Unit Price": 93,
+    "Total Sale": 1767
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 16,
+    "Unit Price": 1390,
+    "Total Sale": 22240
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 4,
+    "Unit Price": 430,
+    "Total Sale": 1720
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 2,
+    "Unit Price": 194,
+    "Total Sale": 388
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 13,
+    "Unit Price": 1400,
+    "Total Sale": 18200
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 1,
+    "Unit Price": 412,
+    "Total Sale": 412
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 17,
+    "Unit Price": 1123,
+    "Total Sale": 19091
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 13,
+    "Unit Price": 1138,
+    "Total Sale": 14794
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 4,
+    "Unit Price": 404,
+    "Total Sale": 1616
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 7,
+    "Unit Price": 849,
+    "Total Sale": 5943
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 17,
+    "Unit Price": 1237,
+    "Total Sale": 21029
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 9,
+    "Unit Price": 1214,
+    "Total Sale": 10926
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 4,
+    "Unit Price": 875,
+    "Total Sale": 3500
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 19,
+    "Unit Price": 1201,
+    "Total Sale": 22819
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 1,
+    "Unit Price": 447,
+    "Total Sale": 447
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 10,
+    "Unit Price": 929,
+    "Total Sale": 9290
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 4,
+    "Unit Price": 512,
+    "Total Sale": 2048
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 9,
+    "Unit Price": 857,
+    "Total Sale": 7713
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 13,
+    "Unit Price": 236,
+    "Total Sale": 3068
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 14,
+    "Unit Price": 781,
+    "Total Sale": 10934
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 10,
+    "Unit Price": 1263,
+    "Total Sale": 12630
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 6,
+    "Unit Price": 1461,
+    "Total Sale": 8766
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 16,
+    "Unit Price": 478,
+    "Total Sale": 7648
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 6,
+    "Unit Price": 907,
+    "Total Sale": 5442
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 17,
+    "Unit Price": 1357,
+    "Total Sale": 23069
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 10,
+    "Unit Price": 286,
+    "Total Sale": 2860
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 18,
+    "Unit Price": 1267,
+    "Total Sale": 22806
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 18,
+    "Unit Price": 1360,
+    "Total Sale": 24480
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 3,
+    "Unit Price": 820,
+    "Total Sale": 2460
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 15,
+    "Unit Price": 807,
+    "Total Sale": 12105
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 15,
+    "Unit Price": 185,
+    "Total Sale": 2775
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 4,
+    "Unit Price": 841,
+    "Total Sale": 3364
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 9,
+    "Unit Price": 220,
+    "Total Sale": 1980
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 19,
+    "Unit Price": 208,
+    "Total Sale": 3952
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 17,
+    "Unit Price": 250,
+    "Total Sale": 4250
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 11,
+    "Unit Price": 1011,
+    "Total Sale": 11121
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 9,
+    "Unit Price": 632,
+    "Total Sale": 5688
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 10,
+    "Unit Price": 925,
+    "Total Sale": 9250
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 18,
+    "Unit Price": 420,
+    "Total Sale": 7560
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 13,
+    "Unit Price": 152,
+    "Total Sale": 1976
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 8,
+    "Unit Price": 1051,
+    "Total Sale": 8408
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 7,
+    "Unit Price": 1198,
+    "Total Sale": 8386
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 17,
+    "Unit Price": 1386,
+    "Total Sale": 23562
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 15,
+    "Unit Price": 1025,
+    "Total Sale": 15375
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 15,
+    "Unit Price": 847,
+    "Total Sale": 12705
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 1,
+    "Unit Price": 1303,
+    "Total Sale": 1303
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 14,
+    "Unit Price": 707,
+    "Total Sale": 9898
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 5,
+    "Unit Price": 931,
+    "Total Sale": 4655
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 11,
+    "Unit Price": 1270,
+    "Total Sale": 13970
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 16,
+    "Unit Price": 782,
+    "Total Sale": 12512
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 2,
+    "Unit Price": 472,
+    "Total Sale": 944
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 8,
+    "Unit Price": 621,
+    "Total Sale": 4968
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 11,
+    "Unit Price": 220,
+    "Total Sale": 2420
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 18,
+    "Unit Price": 1455,
+    "Total Sale": 26190
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 3,
+    "Unit Price": 222,
+    "Total Sale": 666
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 1,
+    "Unit Price": 712,
+    "Total Sale": 712
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 11,
+    "Unit Price": 502,
+    "Total Sale": 5522
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 16,
+    "Unit Price": 399,
+    "Total Sale": 6384
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 18,
+    "Unit Price": 543,
+    "Total Sale": 9774
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 16,
+    "Unit Price": 669,
+    "Total Sale": 10704
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 10,
+    "Unit Price": 1077,
+    "Total Sale": 10770
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 18,
+    "Unit Price": 1166,
+    "Total Sale": 20988
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 6,
+    "Unit Price": 968,
+    "Total Sale": 5808
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 19,
+    "Unit Price": 55,
+    "Total Sale": 1045
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 4,
+    "Unit Price": 337,
+    "Total Sale": 1348
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 13,
+    "Unit Price": 1219,
+    "Total Sale": 15847
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 14,
+    "Unit Price": 1497,
+    "Total Sale": 20958
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 3,
+    "Unit Price": 657,
+    "Total Sale": 1971
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 10,
+    "Unit Price": 506,
+    "Total Sale": 5060
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 6,
+    "Unit Price": 1275,
+    "Total Sale": 7650
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 1,
+    "Unit Price": 1285,
+    "Total Sale": 1285
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 14,
+    "Unit Price": 1079,
+    "Total Sale": 15106
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 8,
+    "Unit Price": 673,
+    "Total Sale": 5384
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 19,
+    "Unit Price": 425,
+    "Total Sale": 8075
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 14,
+    "Unit Price": 496,
+    "Total Sale": 6944
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 10,
+    "Unit Price": 884,
+    "Total Sale": 8840
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 17,
+    "Unit Price": 1179,
+    "Total Sale": 20043
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 9,
+    "Unit Price": 860,
+    "Total Sale": 7740
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 6,
+    "Unit Price": 1474,
+    "Total Sale": 8844
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 11,
+    "Unit Price": 1169,
+    "Total Sale": 12859
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 7,
+    "Unit Price": 1461,
+    "Total Sale": 10227
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 17,
+    "Unit Price": 1008,
+    "Total Sale": 17136
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 1,
+    "Unit Price": 898,
+    "Total Sale": 898
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 5,
+    "Unit Price": 858,
+    "Total Sale": 4290
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 9,
+    "Unit Price": 1028,
+    "Total Sale": 9252
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 18,
+    "Unit Price": 465,
+    "Total Sale": 8370
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 2,
+    "Unit Price": 775,
+    "Total Sale": 1550
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 11,
+    "Unit Price": 503,
+    "Total Sale": 5533
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 6,
+    "Unit Price": 1364,
+    "Total Sale": 8184
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 8,
+    "Unit Price": 1266,
+    "Total Sale": 10128
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 4,
+    "Unit Price": 199,
+    "Total Sale": 796
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 18,
+    "Unit Price": 808,
+    "Total Sale": 14544
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 11,
+    "Unit Price": 828,
+    "Total Sale": 9108
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 5,
+    "Unit Price": 1022,
+    "Total Sale": 5110
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 15,
+    "Unit Price": 812,
+    "Total Sale": 12180
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 18,
+    "Unit Price": 1051,
+    "Total Sale": 18918
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 2,
+    "Unit Price": 1466,
+    "Total Sale": 2932
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 11,
+    "Unit Price": 1389,
+    "Total Sale": 15279
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 13,
+    "Unit Price": 125,
+    "Total Sale": 1625
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 4,
+    "Unit Price": 648,
+    "Total Sale": 2592
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 7,
+    "Unit Price": 1343,
+    "Total Sale": 9401
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 11,
+    "Unit Price": 274,
+    "Total Sale": 3014
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 4,
+    "Unit Price": 162,
+    "Total Sale": 648
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 15,
+    "Unit Price": 300,
+    "Total Sale": 4500
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 1,
+    "Unit Price": 1306,
+    "Total Sale": 1306
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 3,
+    "Unit Price": 890,
+    "Total Sale": 2670
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 14,
+    "Unit Price": 763,
+    "Total Sale": 10682
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 6,
+    "Unit Price": 1156,
+    "Total Sale": 6936
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 18,
+    "Unit Price": 174,
+    "Total Sale": 3132
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 1,
+    "Unit Price": 1248,
+    "Total Sale": 1248
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 6,
+    "Unit Price": 1142,
+    "Total Sale": 6852
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 6,
+    "Unit Price": 1120,
+    "Total Sale": 6720
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 16,
+    "Unit Price": 933,
+    "Total Sale": 14928
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 5,
+    "Unit Price": 1329,
+    "Total Sale": 6645
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 17,
+    "Unit Price": 79,
+    "Total Sale": 1343
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 10,
+    "Unit Price": 330,
+    "Total Sale": 3300
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 18,
+    "Unit Price": 973,
+    "Total Sale": 17514
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 7,
+    "Unit Price": 1310,
+    "Total Sale": 9170
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 3,
+    "Unit Price": 1321,
+    "Total Sale": 3963
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 13,
+    "Unit Price": 417,
+    "Total Sale": 5421
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 15,
+    "Unit Price": 544,
+    "Total Sale": 8160
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 19,
+    "Unit Price": 1098,
+    "Total Sale": 20862
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 3,
+    "Unit Price": 767,
+    "Total Sale": 2301
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 4,
+    "Unit Price": 1066,
+    "Total Sale": 4264
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 5,
+    "Unit Price": 1387,
+    "Total Sale": 6935
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 1,
+    "Unit Price": 655,
+    "Total Sale": 655
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 4,
+    "Unit Price": 424,
+    "Total Sale": 1696
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 12,
+    "Unit Price": 688,
+    "Total Sale": 8256
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 10,
+    "Unit Price": 1098,
+    "Total Sale": 10980
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 13,
+    "Unit Price": 1407,
+    "Total Sale": 18291
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 14,
+    "Unit Price": 1428,
+    "Total Sale": 19992
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 5,
+    "Unit Price": 165,
+    "Total Sale": 825
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 4,
+    "Unit Price": 97,
+    "Total Sale": 388
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 14,
+    "Unit Price": 148,
+    "Total Sale": 2072
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 10,
+    "Unit Price": 454,
+    "Total Sale": 4540
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 17,
+    "Unit Price": 1287,
+    "Total Sale": 21879
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 10,
+    "Unit Price": 734,
+    "Total Sale": 7340
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 7,
+    "Unit Price": 952,
+    "Total Sale": 6664
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 16,
+    "Unit Price": 552,
+    "Total Sale": 8832
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 1,
+    "Unit Price": 943,
+    "Total Sale": 943
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 17,
+    "Unit Price": 307,
+    "Total Sale": 5219
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 9,
+    "Unit Price": 893,
+    "Total Sale": 8037
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 6,
+    "Unit Price": 170,
+    "Total Sale": 1020
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 19,
+    "Unit Price": 859,
+    "Total Sale": 16321
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 13,
+    "Unit Price": 1027,
+    "Total Sale": 13351
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 3,
+    "Unit Price": 103,
+    "Total Sale": 309
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 7,
+    "Unit Price": 1068,
+    "Total Sale": 7476
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 9,
+    "Unit Price": 1404,
+    "Total Sale": 12636
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 5,
+    "Unit Price": 833,
+    "Total Sale": 4165
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 10,
+    "Unit Price": 290,
+    "Total Sale": 2900
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 17,
+    "Unit Price": 532,
+    "Total Sale": 9044
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 12,
+    "Unit Price": 1062,
+    "Total Sale": 12744
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 16,
+    "Unit Price": 236,
+    "Total Sale": 3776
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 3,
+    "Unit Price": 705,
+    "Total Sale": 2115
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 9,
+    "Unit Price": 311,
+    "Total Sale": 2799
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 15,
+    "Unit Price": 1002,
+    "Total Sale": 15030
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 5,
+    "Unit Price": 1437,
+    "Total Sale": 7185
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 13,
+    "Unit Price": 540,
+    "Total Sale": 7020
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 14,
+    "Unit Price": 480,
+    "Total Sale": 6720
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 15,
+    "Unit Price": 288,
+    "Total Sale": 4320
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 16,
+    "Unit Price": 353,
+    "Total Sale": 5648
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 13,
+    "Unit Price": 347,
+    "Total Sale": 4511
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 17,
+    "Unit Price": 125,
+    "Total Sale": 2125
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 8,
+    "Unit Price": 1406,
+    "Total Sale": 11248
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 2,
+    "Unit Price": 1048,
+    "Total Sale": 2096
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 5,
+    "Unit Price": 691,
+    "Total Sale": 3455
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 6,
+    "Unit Price": 876,
+    "Total Sale": 5256
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 12,
+    "Unit Price": 332,
+    "Total Sale": 3984
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 18,
+    "Unit Price": 640,
+    "Total Sale": 11520
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 1,
+    "Unit Price": 121,
+    "Total Sale": 121
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 17,
+    "Unit Price": 1336,
+    "Total Sale": 22712
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 11,
+    "Unit Price": 752,
+    "Total Sale": 8272
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 10,
+    "Unit Price": 624,
+    "Total Sale": 6240
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 19,
+    "Unit Price": 1049,
+    "Total Sale": 19931
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 14,
+    "Unit Price": 941,
+    "Total Sale": 13174
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 10,
+    "Unit Price": 61,
+    "Total Sale": 610
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 15,
+    "Unit Price": 190,
+    "Total Sale": 2850
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 19,
+    "Unit Price": 66,
+    "Total Sale": 1254
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 4,
+    "Unit Price": 1136,
+    "Total Sale": 4544
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 2,
+    "Unit Price": 302,
+    "Total Sale": 604
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 9,
+    "Unit Price": 514,
+    "Total Sale": 4626
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 10,
+    "Unit Price": 425,
+    "Total Sale": 4250
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 11,
+    "Unit Price": 1030,
+    "Total Sale": 11330
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 14,
+    "Unit Price": 569,
+    "Total Sale": 7966
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 7,
+    "Unit Price": 139,
+    "Total Sale": 973
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 15,
+    "Unit Price": 769,
+    "Total Sale": 11535
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 19,
+    "Unit Price": 853,
+    "Total Sale": 16207
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 15,
+    "Unit Price": 845,
+    "Total Sale": 12675
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 8,
+    "Unit Price": 679,
+    "Total Sale": 5432
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 11,
+    "Unit Price": 1248,
+    "Total Sale": 13728
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 9,
+    "Unit Price": 125,
+    "Total Sale": 1125
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 15,
+    "Unit Price": 975,
+    "Total Sale": 14625
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 1,
+    "Unit Price": 449,
+    "Total Sale": 449
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 1,
+    "Unit Price": 1019,
+    "Total Sale": 1019
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 19,
+    "Unit Price": 1144,
+    "Total Sale": 21736
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 3,
+    "Unit Price": 1253,
+    "Total Sale": 3759
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 10,
+    "Unit Price": 1197,
+    "Total Sale": 11970
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 8,
+    "Unit Price": 1454,
+    "Total Sale": 11632
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 15,
+    "Unit Price": 1366,
+    "Total Sale": 20490
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 10,
+    "Unit Price": 846,
+    "Total Sale": 8460
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 1,
+    "Unit Price": 244,
+    "Total Sale": 244
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 18,
+    "Unit Price": 277,
+    "Total Sale": 4986
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 2,
+    "Unit Price": 510,
+    "Total Sale": 1020
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 19,
+    "Unit Price": 667,
+    "Total Sale": 12673
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 13,
+    "Unit Price": 1094,
+    "Total Sale": 14222
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 1,
+    "Unit Price": 113,
+    "Total Sale": 113
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 2,
+    "Unit Price": 214,
+    "Total Sale": 428
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 16,
+    "Unit Price": 76,
+    "Total Sale": 1216
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 15,
+    "Unit Price": 1384,
+    "Total Sale": 20760
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 13,
+    "Unit Price": 1061,
+    "Total Sale": 13793
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 16,
+    "Unit Price": 334,
+    "Total Sale": 5344
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 17,
+    "Unit Price": 330,
+    "Total Sale": 5610
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 7,
+    "Unit Price": 887,
+    "Total Sale": 6209
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 17,
+    "Unit Price": 880,
+    "Total Sale": 14960
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 7,
+    "Unit Price": 1237,
+    "Total Sale": 8659
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 13,
+    "Unit Price": 967,
+    "Total Sale": 12571
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 5,
+    "Unit Price": 273,
+    "Total Sale": 1365
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 17,
+    "Unit Price": 833,
+    "Total Sale": 14161
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 3,
+    "Unit Price": 1219,
+    "Total Sale": 3657
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 7,
+    "Unit Price": 1014,
+    "Total Sale": 7098
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 17,
+    "Unit Price": 999,
+    "Total Sale": 16983
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 7,
+    "Unit Price": 1103,
+    "Total Sale": 7721
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 1,
+    "Unit Price": 94,
+    "Total Sale": 94
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 17,
+    "Unit Price": 520,
+    "Total Sale": 8840
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 17,
+    "Unit Price": 83,
+    "Total Sale": 1411
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 11,
+    "Unit Price": 702,
+    "Total Sale": 7722
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 3,
+    "Unit Price": 879,
+    "Total Sale": 2637
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 15,
+    "Unit Price": 270,
+    "Total Sale": 4050
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 11,
+    "Unit Price": 583,
+    "Total Sale": 6413
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 16,
+    "Unit Price": 741,
+    "Total Sale": 11856
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 9,
+    "Unit Price": 1440,
+    "Total Sale": 12960
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 1,
+    "Unit Price": 981,
+    "Total Sale": 981
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 16,
+    "Unit Price": 890,
+    "Total Sale": 14240
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 9,
+    "Unit Price": 1060,
+    "Total Sale": 9540
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 19,
+    "Unit Price": 631,
+    "Total Sale": 11989
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 12,
+    "Unit Price": 1189,
+    "Total Sale": 14268
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 19,
+    "Unit Price": 288,
+    "Total Sale": 5472
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 9,
+    "Unit Price": 1408,
+    "Total Sale": 12672
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 7,
+    "Unit Price": 490,
+    "Total Sale": 3430
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 14,
+    "Unit Price": 197,
+    "Total Sale": 2758
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 19,
+    "Unit Price": 1082,
+    "Total Sale": 20558
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 19,
+    "Unit Price": 1361,
+    "Total Sale": 25859
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 2,
+    "Unit Price": 437,
+    "Total Sale": 874
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 9,
+    "Unit Price": 1123,
+    "Total Sale": 10107
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 13,
+    "Unit Price": 965,
+    "Total Sale": 12545
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 15,
+    "Unit Price": 687,
+    "Total Sale": 10305
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 3,
+    "Unit Price": 327,
+    "Total Sale": 981
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 11,
+    "Unit Price": 1038,
+    "Total Sale": 11418
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 14,
+    "Unit Price": 1373,
+    "Total Sale": 19222
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 8,
+    "Unit Price": 638,
+    "Total Sale": 5104
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 18,
+    "Unit Price": 698,
+    "Total Sale": 12564
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 19,
+    "Unit Price": 667,
+    "Total Sale": 12673
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 16,
+    "Unit Price": 184,
+    "Total Sale": 2944
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 2,
+    "Unit Price": 629,
+    "Total Sale": 1258
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 8,
+    "Unit Price": 1220,
+    "Total Sale": 9760
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 6,
+    "Unit Price": 539,
+    "Total Sale": 3234
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 12,
+    "Unit Price": 527,
+    "Total Sale": 6324
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 15,
+    "Unit Price": 1232,
+    "Total Sale": 18480
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 8,
+    "Unit Price": 433,
+    "Total Sale": 3464
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 4,
+    "Unit Price": 212,
+    "Total Sale": 848
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 15,
+    "Unit Price": 490,
+    "Total Sale": 7350
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 17,
+    "Unit Price": 1262,
+    "Total Sale": 21454
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 13,
+    "Unit Price": 464,
+    "Total Sale": 6032
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 18,
+    "Unit Price": 1412,
+    "Total Sale": 25416
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 2,
+    "Unit Price": 1254,
+    "Total Sale": 2508
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 13,
+    "Unit Price": 337,
+    "Total Sale": 4381
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 13,
+    "Unit Price": 236,
+    "Total Sale": 3068
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 15,
+    "Unit Price": 1211,
+    "Total Sale": 18165
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 10,
+    "Unit Price": 179,
+    "Total Sale": 1790
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 3,
+    "Unit Price": 243,
+    "Total Sale": 729
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 19,
+    "Unit Price": 365,
+    "Total Sale": 6935
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 3,
+    "Unit Price": 193,
+    "Total Sale": 579
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 14,
+    "Unit Price": 65,
+    "Total Sale": 910
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 8,
+    "Unit Price": 1375,
+    "Total Sale": 11000
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 4,
+    "Unit Price": 472,
+    "Total Sale": 1888
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 11,
+    "Unit Price": 294,
+    "Total Sale": 3234
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 11,
+    "Unit Price": 976,
+    "Total Sale": 10736
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 11,
+    "Unit Price": 1180,
+    "Total Sale": 12980
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 2,
+    "Unit Price": 1161,
+    "Total Sale": 2322
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 17,
+    "Unit Price": 178,
+    "Total Sale": 3026
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 9,
+    "Unit Price": 956,
+    "Total Sale": 8604
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 2,
+    "Unit Price": 936,
+    "Total Sale": 1872
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 15,
+    "Unit Price": 390,
+    "Total Sale": 5850
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 16,
+    "Unit Price": 53,
+    "Total Sale": 848
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 4,
+    "Unit Price": 1400,
+    "Total Sale": 5600
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 8,
+    "Unit Price": 1483,
+    "Total Sale": 11864
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 9,
+    "Unit Price": 355,
+    "Total Sale": 3195
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 5,
+    "Unit Price": 957,
+    "Total Sale": 4785
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 16,
+    "Unit Price": 656,
+    "Total Sale": 10496
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 13,
+    "Unit Price": 1298,
+    "Total Sale": 16874
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 7,
+    "Unit Price": 1421,
+    "Total Sale": 9947
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 17,
+    "Unit Price": 1041,
+    "Total Sale": 17697
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 3,
+    "Unit Price": 370,
+    "Total Sale": 1110
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 5,
+    "Unit Price": 608,
+    "Total Sale": 3040
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 19,
+    "Unit Price": 1254,
+    "Total Sale": 23826
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 12,
+    "Unit Price": 667,
+    "Total Sale": 8004
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 7,
+    "Unit Price": 760,
+    "Total Sale": 5320
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 9,
+    "Unit Price": 1459,
+    "Total Sale": 13131
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 6,
+    "Unit Price": 1181,
+    "Total Sale": 7086
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 17,
+    "Unit Price": 580,
+    "Total Sale": 9860
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 16,
+    "Unit Price": 459,
+    "Total Sale": 7344
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 3,
+    "Unit Price": 1369,
+    "Total Sale": 4107
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 4,
+    "Unit Price": 867,
+    "Total Sale": 3468
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 10,
+    "Unit Price": 1244,
+    "Total Sale": 12440
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 5,
+    "Unit Price": 1404,
+    "Total Sale": 7020
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 10,
+    "Unit Price": 542,
+    "Total Sale": 5420
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 12,
+    "Unit Price": 1268,
+    "Total Sale": 15216
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 10,
+    "Unit Price": 61,
+    "Total Sale": 610
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 13,
+    "Unit Price": 244,
+    "Total Sale": 3172
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 11,
+    "Unit Price": 539,
+    "Total Sale": 5929
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 16,
+    "Unit Price": 844,
+    "Total Sale": 13504
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 8,
+    "Unit Price": 930,
+    "Total Sale": 7440
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 8,
+    "Unit Price": 231,
+    "Total Sale": 1848
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 8,
+    "Unit Price": 1011,
+    "Total Sale": 8088
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 13,
+    "Unit Price": 705,
+    "Total Sale": 9165
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 2,
+    "Unit Price": 1389,
+    "Total Sale": 2778
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 12,
+    "Unit Price": 743,
+    "Total Sale": 8916
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 10,
+    "Unit Price": 79,
+    "Total Sale": 790
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 12,
+    "Unit Price": 1169,
+    "Total Sale": 14028
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 11,
+    "Unit Price": 1454,
+    "Total Sale": 15994
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 15,
+    "Unit Price": 827,
+    "Total Sale": 12405
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 16,
+    "Unit Price": 493,
+    "Total Sale": 7888
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 17,
+    "Unit Price": 347,
+    "Total Sale": 5899
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 2,
+    "Unit Price": 857,
+    "Total Sale": 1714
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 18,
+    "Unit Price": 894,
+    "Total Sale": 16092
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 12,
+    "Unit Price": 1065,
+    "Total Sale": 12780
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 19,
+    "Unit Price": 1434,
+    "Total Sale": 27246
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 18,
+    "Unit Price": 1447,
+    "Total Sale": 26046
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 17,
+    "Unit Price": 603,
+    "Total Sale": 10251
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 6,
+    "Unit Price": 352,
+    "Total Sale": 2112
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 15,
+    "Unit Price": 470,
+    "Total Sale": 7050
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 3,
+    "Unit Price": 1319,
+    "Total Sale": 3957
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 6,
+    "Unit Price": 1310,
+    "Total Sale": 7860
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 3,
+    "Unit Price": 234,
+    "Total Sale": 702
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 1,
+    "Unit Price": 517,
+    "Total Sale": 517
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 13,
+    "Unit Price": 803,
+    "Total Sale": 10439
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 14,
+    "Unit Price": 412,
+    "Total Sale": 5768
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 13,
+    "Unit Price": 1356,
+    "Total Sale": 17628
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 4,
+    "Unit Price": 385,
+    "Total Sale": 1540
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 7,
+    "Unit Price": 211,
+    "Total Sale": 1477
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 10,
+    "Unit Price": 1233,
+    "Total Sale": 12330
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 7,
+    "Unit Price": 1395,
+    "Total Sale": 9765
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 15,
+    "Unit Price": 61,
+    "Total Sale": 915
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 15,
+    "Unit Price": 1497,
+    "Total Sale": 22455
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 4,
+    "Unit Price": 1146,
+    "Total Sale": 4584
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 6,
+    "Unit Price": 637,
+    "Total Sale": 3822
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 5,
+    "Unit Price": 250,
+    "Total Sale": 1250
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 12,
+    "Unit Price": 571,
+    "Total Sale": 6852
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 1,
+    "Unit Price": 554,
+    "Total Sale": 554
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 8,
+    "Unit Price": 837,
+    "Total Sale": 6696
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 1,
+    "Unit Price": 1112,
+    "Total Sale": 1112
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 5,
+    "Unit Price": 109,
+    "Total Sale": 545
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 6,
+    "Unit Price": 627,
+    "Total Sale": 3762
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 3,
+    "Unit Price": 370,
+    "Total Sale": 1110
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 15,
+    "Unit Price": 1481,
+    "Total Sale": 22215
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 5,
+    "Unit Price": 972,
+    "Total Sale": 4860
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 14,
+    "Unit Price": 1459,
+    "Total Sale": 20426
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 18,
+    "Unit Price": 618,
+    "Total Sale": 11124
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 16,
+    "Unit Price": 1151,
+    "Total Sale": 18416
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 6,
+    "Unit Price": 1267,
+    "Total Sale": 7602
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 14,
+    "Unit Price": 1358,
+    "Total Sale": 19012
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 8,
+    "Unit Price": 576,
+    "Total Sale": 4608
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 7,
+    "Unit Price": 573,
+    "Total Sale": 4011
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 8,
+    "Unit Price": 662,
+    "Total Sale": 5296
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 13,
+    "Unit Price": 1229,
+    "Total Sale": 15977
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 6,
+    "Unit Price": 1413,
+    "Total Sale": 8478
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 18,
+    "Unit Price": 174,
+    "Total Sale": 3132
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Edward",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 2,
+    "Unit Price": 920,
+    "Total Sale": 1840
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 8,
+    "Unit Price": 329,
+    "Total Sale": 2632
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Edward",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 11,
+    "Unit Price": 966,
+    "Total Sale": 10626
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 1,
+    "Unit Price": 671,
+    "Total Sale": 671
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 6,
+    "Unit Price": 895,
+    "Total Sale": 5370
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 16,
+    "Unit Price": 723,
+    "Total Sale": 11568
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 12,
+    "Unit Price": 1201,
+    "Total Sale": 14412
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 11,
+    "Unit Price": 363,
+    "Total Sale": 3993
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 10,
+    "Unit Price": 381,
+    "Total Sale": 3810
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 3,
+    "Unit Price": 1223,
+    "Total Sale": 3669
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 13,
+    "Unit Price": 85,
+    "Total Sale": 1105
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 3,
+    "Unit Price": 1493,
+    "Total Sale": 4479
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 15,
+    "Unit Price": 1095,
+    "Total Sale": 16425
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 16,
+    "Unit Price": 255,
+    "Total Sale": 4080
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 13,
+    "Unit Price": 688,
+    "Total Sale": 8944
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 17,
+    "Unit Price": 897,
+    "Total Sale": 15249
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 3,
+    "Unit Price": 1429,
+    "Total Sale": 4287
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 11,
+    "Unit Price": 489,
+    "Total Sale": 5379
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 19,
+    "Unit Price": 778,
+    "Total Sale": 14782
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 11,
+    "Unit Price": 1169,
+    "Total Sale": 12859
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 16,
+    "Unit Price": 990,
+    "Total Sale": 15840
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 3,
+    "Unit Price": 213,
+    "Total Sale": 639
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 6,
+    "Unit Price": 197,
+    "Total Sale": 1182
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 14,
+    "Unit Price": 343,
+    "Total Sale": 4802
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 18,
+    "Unit Price": 244,
+    "Total Sale": 4392
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 17,
+    "Unit Price": 712,
+    "Total Sale": 12104
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 4,
+    "Unit Price": 529,
+    "Total Sale": 2116
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 15,
+    "Unit Price": 172,
+    "Total Sale": 2580
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 11,
+    "Unit Price": 1473,
+    "Total Sale": 16203
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 3,
+    "Unit Price": 748,
+    "Total Sale": 2244
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 3,
+    "Unit Price": 1014,
+    "Total Sale": 3042
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 16,
+    "Unit Price": 710,
+    "Total Sale": 11360
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 5,
+    "Unit Price": 1177,
+    "Total Sale": 5885
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 10,
+    "Unit Price": 759,
+    "Total Sale": 7590
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 19,
+    "Unit Price": 445,
+    "Total Sale": 8455
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 4,
+    "Unit Price": 961,
+    "Total Sale": 3844
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 19,
+    "Unit Price": 1410,
+    "Total Sale": 26790
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 11,
+    "Unit Price": 1054,
+    "Total Sale": 11594
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Alice",
+    "Region": "North",
+    "Product": "Printer",
+    "Units Sold": 2,
+    "Unit Price": 1215,
+    "Total Sale": 2430
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 10,
+    "Unit Price": 366,
+    "Total Sale": 3660
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 11,
+    "Unit Price": 1474,
+    "Total Sale": 16214
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 16,
+    "Unit Price": 730,
+    "Total Sale": 11680
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 19,
+    "Unit Price": 1383,
+    "Total Sale": 26277
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 11,
+    "Unit Price": 544,
+    "Total Sale": 5984
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 14,
+    "Unit Price": 605,
+    "Total Sale": 8470
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 2,
+    "Unit Price": 659,
+    "Total Sale": 1318
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 5,
+    "Unit Price": 158,
+    "Total Sale": 790
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 5,
+    "Unit Price": 421,
+    "Total Sale": 2105
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 19,
+    "Unit Price": 904,
+    "Total Sale": 17176
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 12,
+    "Unit Price": 665,
+    "Total Sale": 7980
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 18,
+    "Unit Price": 817,
+    "Total Sale": 14706
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 4,
+    "Unit Price": 255,
+    "Total Sale": 1020
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 17,
+    "Unit Price": 896,
+    "Total Sale": 15232
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 10,
+    "Unit Price": 92,
+    "Total Sale": 920
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 6,
+    "Unit Price": 914,
+    "Total Sale": 5484
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 14,
+    "Unit Price": 1318,
+    "Total Sale": 18452
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Charlie",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 11,
+    "Unit Price": 1360,
+    "Total Sale": 14960
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 11,
+    "Unit Price": 1428,
+    "Total Sale": 15708
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 18,
+    "Unit Price": 834,
+    "Total Sale": 15012
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Fiona",
+    "Region": "East",
+    "Product": "Keyboard",
+    "Units Sold": 18,
+    "Unit Price": 525,
+    "Total Sale": 9450
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Alice",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 11,
+    "Unit Price": 132,
+    "Total Sale": 1452
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 12,
+    "Unit Price": 1183,
+    "Total Sale": 14196
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 5,
+    "Unit Price": 239,
+    "Total Sale": 1195
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 9,
+    "Unit Price": 849,
+    "Total Sale": 7641
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 9,
+    "Unit Price": 985,
+    "Total Sale": 8865
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 10,
+    "Unit Price": 300,
+    "Total Sale": 3000
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 19,
+    "Unit Price": 340,
+    "Total Sale": 6460
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 1,
+    "Unit Price": 1274,
+    "Total Sale": 1274
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 7,
+    "Unit Price": 375,
+    "Total Sale": 2625
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 4,
+    "Unit Price": 1482,
+    "Total Sale": 5928
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 1,
+    "Unit Price": 886,
+    "Total Sale": 886
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Monitor",
+    "Units Sold": 15,
+    "Unit Price": 557,
+    "Total Sale": 8355
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 8,
+    "Unit Price": 780,
+    "Total Sale": 6240
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Fiona",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 12,
+    "Unit Price": 121,
+    "Total Sale": 1452
+  },
+  {
+    "Date": "Dec 2024",
+    "Salesperson": "Bob",
+    "Region": "West",
+    "Product": "Monitor",
+    "Units Sold": 18,
+    "Unit Price": 1320,
+    "Total Sale": 23760
+  },
+  {
+    "Date": "Mar 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 15,
+    "Unit Price": 690,
+    "Total Sale": 10350
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Printer",
+    "Units Sold": 17,
+    "Unit Price": 989,
+    "Total Sale": 16813
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Charlie",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 14,
+    "Unit Price": 657,
+    "Total Sale": 9198
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Alice",
+    "Region": "West",
+    "Product": "Laptop",
+    "Units Sold": 14,
+    "Unit Price": 615,
+    "Total Sale": 8610
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Diana",
+    "Region": "West",
+    "Product": "Printer",
+    "Units Sold": 18,
+    "Unit Price": 1417,
+    "Total Sale": 25506
+  },
+  {
+    "Date": "Apr 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 18,
+    "Unit Price": 103,
+    "Total Sale": 1854
+  },
+  {
+    "Date": "Oct 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 16,
+    "Unit Price": 577,
+    "Total Sale": 9232
+  },
+  {
+    "Date": "Feb 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Laptop",
+    "Units Sold": 1,
+    "Unit Price": 660,
+    "Total Sale": 660
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Bob",
+    "Region": "East",
+    "Product": "Laptop",
+    "Units Sold": 11,
+    "Unit Price": 242,
+    "Total Sale": 2662
+  },
+  {
+    "Date": "Aug 2024",
+    "Salesperson": "Fiona",
+    "Region": "South",
+    "Product": "Mouse",
+    "Units Sold": 15,
+    "Unit Price": 107,
+    "Total Sale": 1605
+  },
+  {
+    "Date": "Nov 2024",
+    "Salesperson": "Diana",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 12,
+    "Unit Price": 1184,
+    "Total Sale": 14208
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Diana",
+    "Region": "North",
+    "Product": "Laptop",
+    "Units Sold": 8,
+    "Unit Price": 178,
+    "Total Sale": 1424
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Mouse",
+    "Units Sold": 6,
+    "Unit Price": 755,
+    "Total Sale": 4530
+  },
+  {
+    "Date": "Sep 2024",
+    "Salesperson": "Alice",
+    "Region": "South",
+    "Product": "Monitor",
+    "Units Sold": 3,
+    "Unit Price": 901,
+    "Total Sale": 2703
+  },
+  {
+    "Date": "Jan 2024",
+    "Salesperson": "Edward",
+    "Region": "West",
+    "Product": "Keyboard",
+    "Units Sold": 13,
+    "Unit Price": 1399,
+    "Total Sale": 18187
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Charlie",
+    "Region": "South",
+    "Product": "Keyboard",
+    "Units Sold": 13,
+    "Unit Price": 57,
+    "Total Sale": 741
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Bob",
+    "Region": "North",
+    "Product": "Keyboard",
+    "Units Sold": 2,
+    "Unit Price": 78,
+    "Total Sale": 156
+  },
+  {
+    "Date": "May 2024",
+    "Salesperson": "Charlie",
+    "Region": "North",
+    "Product": "Monitor",
+    "Units Sold": 5,
+    "Unit Price": 1185,
+    "Total Sale": 5925
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Fiona",
+    "Region": "North",
+    "Product": "Mouse",
+    "Units Sold": 17,
+    "Unit Price": 996,
+    "Total Sale": 16932
+  },
+  {
+    "Date": "Jun 2024",
+    "Salesperson": "Diana",
+    "Region": "South",
+    "Product": "Printer",
+    "Units Sold": 6,
+    "Unit Price": 180,
+    "Total Sale": 1080
+  },
+  {
+    "Date": "Jul 2024",
+    "Salesperson": "Edward",
+    "Region": "East",
+    "Product": "Mouse",
+    "Units Sold": 2,
+    "Unit Price": 237,
+    "Total Sale": 474
+  }
+]
